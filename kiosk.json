@@ -1,0 +1,6 @@
+{
+  "initial": ["/dev/console"],
+  "producers": {"scan-manager":"/dev/scan0","receipt-manager":"/dev/receipt"},
+  "consumers": {"intake-reader":"/dev/scan0","label-worker":"/dev/receipt"},
+  "budget_ms": 1500
+}
