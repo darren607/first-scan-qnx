@@ -1,0 +1,9 @@
+[+script] .script = {
+    display_msg "Starting intake"
+    scan-manager &
+    receipt-manager &
+    waitfor /dev/scan0 0.8
+    intake-reader &
+    waitfor /dev/receipt 0.5
+    label-worker &
+}
